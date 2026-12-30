@@ -6,12 +6,13 @@
 
 ## 在线试玩
 
-- GitHub Pages：<https://na-feng.github.io/jiangnan-rain-game/>
+- 在线预览（htmlpreview，直接渲染仓库中的 index.html）：<https://htmlpreview.github.io/?https://github.com/Na-Feng/jiangnan-rain-game/blob/main/index.html>
+- 如需更稳定的地址，可免费开启 GitHub Pages：仓库 Settings → Pages → Source 选 “Deploy from a branch”，Branch 选 `main` / `(root)` 保存，约 1 分钟后即可通过 <https://na-feng.github.io/jiangnan-rain-game/> 访问。
 
 ## 如何打开
 
 1. **直接打开**：下载本仓库的 `index.html`（仓库页面点开文件 → 右上角 “Download raw file”，或 `git clone` 本仓库），双击用 Chrome / Edge / Safari / Firefox 打开即可。
-2. **手机**：打开上面的在线链接；或把 `index.html` 传到手机，用浏览器打开。
+2. **手机**：打开上面的在线预览链接；或把 `index.html` 传到手机，用浏览器打开。
 3. **本地起服务（可选）**：在仓库目录运行 `python3 -m http.server 8000`，访问 <http://localhost:8000/>。
 
 ## 玩法
